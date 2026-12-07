@@ -1,0 +1,6 @@
+{
+  "name": "Image Flow Studio",
+  "description": "A node-based canvas for AI image editing, generation, and multi-model workflows with Gemini and OpenAI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
